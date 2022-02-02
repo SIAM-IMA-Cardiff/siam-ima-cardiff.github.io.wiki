@@ -1,1 +1,11 @@
 Welcome to the siam-ima-cardiff.github.io wiki!
+
+## Adding, editing or deleting collections
+News posts, talk posts and board member introductions are stored in separate collections with each post / item having a separate file.
+* [Board members](https://github.com/SIAM-IMA-Cardiff/siam-ima-cardiff.github.io/wiki/Board-members)
+* [News posts](https://github.com/SIAM-IMA-Cardiff/siam-ima-cardiff.github.io/wiki/News-posts)
+* [Talk posts](https://github.com/SIAM-IMA-Cardiff/siam-ima-cardiff.github.io/wiki/Talk-posts)
+
+## Development
+To make changes larger than adding, deleting or modifying a collection please use the following.
+* [Setting up a local development enviroment](https://github.com/SIAM-IMA-Cardiff/siam-ima-cardiff.github.io/wiki/Set-up-on-local-machine)
