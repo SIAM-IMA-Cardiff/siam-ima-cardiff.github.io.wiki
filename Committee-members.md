@@ -18,7 +18,7 @@ Hi, I'm James Smith. Here is my awesome introduction!
 
 ### Parameters
 * `name` (required): Committee member name
-* `image` (required): file name of image file. Images are located in `images/Committee`
+* `image` (optional): file name of image file. Images are located in `images/Committee`. If missing a default image will be used.
 * `function` (optional): Name of role held by committee member
 * `email` (optional): Email address of committee member
 * `website` (optional): Website homepage of committee member. This has to be an absolute URL
