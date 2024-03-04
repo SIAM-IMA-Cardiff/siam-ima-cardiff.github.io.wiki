@@ -10,3 +10,4 @@ News posts, talk posts and board member introductions are stored in separate col
 ## Development
 To make changes larger than adding, deleting or modifying a collection please use the following.
 * [Setting up a local development enviroment](https://github.com/SIAM-IMA-Cardiff/siam-ima-cardiff.github.io/wiki/Set-up-on-local-machine)
+* [Updating Bootstrap]
