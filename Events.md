@@ -21,4 +21,4 @@ Join us for a really cool event. Free food may be provided
 * `event_date` (required): Date of talk in the format YYYY-MM-DD hh:mm
 * `location` (required): Location of the event
 * `location_map` (required): Link to the event location (e.g. google maps link)
-* `type` (required): Event type. This specifies the colour on the calendar 
+* `type` (required): Event type. This specifies the colour on the calendar (talk: orange, social: green, other: blue)
